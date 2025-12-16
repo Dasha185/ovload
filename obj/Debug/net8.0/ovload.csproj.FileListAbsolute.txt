@@ -1,0 +1,15 @@
+C:\Users\user\ovload\bin\Debug\net8.0\ovload.exe
+C:\Users\user\ovload\bin\Debug\net8.0\ovload.deps.json
+C:\Users\user\ovload\bin\Debug\net8.0\ovload.runtimeconfig.json
+C:\Users\user\ovload\bin\Debug\net8.0\ovload.dll
+C:\Users\user\ovload\bin\Debug\net8.0\ovload.pdb
+C:\Users\user\ovload\obj\Debug\net8.0\ovload.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\ovload\obj\Debug\net8.0\ovload.AssemblyInfoInputs.cache
+C:\Users\user\ovload\obj\Debug\net8.0\ovload.AssemblyInfo.cs
+C:\Users\user\ovload\obj\Debug\net8.0\ovload.csproj.CoreCompileInputs.cache
+C:\Users\user\ovload\obj\Debug\net8.0\ovload.sourcelink.json
+C:\Users\user\ovload\obj\Debug\net8.0\ovload.dll
+C:\Users\user\ovload\obj\Debug\net8.0\refint\ovload.dll
+C:\Users\user\ovload\obj\Debug\net8.0\ovload.pdb
+C:\Users\user\ovload\obj\Debug\net8.0\ovload.genruntimeconfig.cache
+C:\Users\user\ovload\obj\Debug\net8.0\ref\ovload.dll
